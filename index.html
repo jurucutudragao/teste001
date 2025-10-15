@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Abrir 10 Sites</title>
+</head>
+<body>
+  <h2>Clique no link abaixo para abrir os sites:</h2>
+  <a href="#" onclick="abrirAbas()">🌐 Abrir 10 sites</a>
+
+  <script>
+    function abrirAbas() {
+      const urls = [
+        'https://twitter.com',
+        'https://www.instagram.com',
+        'https://www.tiktok.com',
+        'https://www.youtube.com',
+        'https://www.wikipedia.org',
+        'https://www.google.com',
+        'https://www.facebook.com',
+        'https://www.linkedin.com',
+        'https://www.reddit.com',
+        'https://www.pinterest.com'
+      ];
+      urls.forEach(url => window.open(url, '_blank'));
+    }
+  </script>
+</body>
+</html>
